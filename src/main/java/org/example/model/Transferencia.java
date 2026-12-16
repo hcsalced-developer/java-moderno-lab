@@ -1,8 +1,8 @@
 package org.example.model;
 
-public record Transferencia (double monto) implements MedioPago{
+public record Transferencia(double monto) implements MedioPago {
 
-    public Transferencia{
+    public Transferencia {
         MedioPago.validarMonto(monto);
     }
 

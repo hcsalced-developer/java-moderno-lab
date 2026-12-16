@@ -9,7 +9,7 @@ class CalculadoraComisionTest {
 
 
     @Test
-    void tarjetaInternacionalCobraCincoPorCiento(){
+    void tarjetaInternacionalCobraCincoPorCiento() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago tarjeta = new Tarjeta(1000, true);
@@ -22,7 +22,7 @@ class CalculadoraComisionTest {
     }
 
     @Test
-    void tarjetaNoInternacionaCobraTresPorCiento(){
+    void tarjetaNoInternacionaCobraTresPorCiento() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago tarjeta = new Tarjeta(1000, false);
@@ -35,7 +35,7 @@ class CalculadoraComisionTest {
     }
 
     @Test
-    void transferenciaUnoPuntoCinco(){
+    void transferenciaUnoPuntoCinco() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago transferencia = new Transferencia(1000);
@@ -48,7 +48,7 @@ class CalculadoraComisionTest {
     }
 
     @Test
-    void billeteraMontoMenorADiez(){
+    void billeteraMontoMenorADiez() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago billetera = new Billetera(9);
@@ -62,7 +62,7 @@ class CalculadoraComisionTest {
 
 
     @Test
-    void billeteraMontoSuperiorANueve(){
+    void billeteraMontoSuperiorANueve() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago Billetera = new Billetera(1000);
@@ -75,7 +75,7 @@ class CalculadoraComisionTest {
     }
 
     @Test
-    void billeteraMontoEsDiez(){
+    void billeteraMontoEsDiez() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago Billetera = new Billetera(10);
@@ -88,7 +88,7 @@ class CalculadoraComisionTest {
     }
 
     @Test
-    void criptoComisionUno(){
+    void criptoComisionUno() {
         //Arrange
         CalculadoraComision calculadoraComision = new CalculadoraComision();
         MedioPago cripto = new Cripto(10);
@@ -101,7 +101,7 @@ class CalculadoraComisionTest {
     }
 
     @Test
-    void errorMontoMenorACero(){
+    void errorMontoMenorACero() {
         //Arrange
         double montoInvalido = -5;
 

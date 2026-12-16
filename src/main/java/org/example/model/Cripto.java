@@ -1,8 +1,8 @@
 package org.example.model;
 
-public record Cripto(double monto) implements MedioPago{
+public record Cripto(double monto) implements MedioPago {
 
-    public Cripto{
+    public Cripto {
         MedioPago.validarMonto(monto);
     }
 
